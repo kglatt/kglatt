@@ -1,6 +1,7 @@
 ## 👋 Hi there, I'm Karla!
 
 🎯 **PRODUCT MANAGER | PAYMENTS • PLATFORM • COMMERCE**  
+
 I specialize in building and scaling payment systems. My strength is making complex environments understandable — and fixable — through observability, metrics, and systems thinking. Whether it's stabilizing a platform, improving authorization rates, or untangling hidden dependencies, I bring clarity to messy systems and turn insights into action.
 ---
 
