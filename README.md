@@ -1,16 +1,15 @@
 ## 👋 Hi there, I'm Karla!
 
-🎯 **PRODUCT MANAGER | MARKETPLACE, PLATFORM & PAYMENT SYSTEMS**  
-I’m passionate about building scalable SaaS and fintech products that deliver real impact. With 8+ years leading marketplace and payment platform growth, I turn complex challenges into seamless user experiences.
-
+🎯 **PRODUCT MANAGER | PAYMENTS • PLATFORM • COMMERCE**  
+I specialize in building and scaling payment systems. My strength is making complex environments understandable — and fixable — through observability, metrics, and systems thinking. Whether it's stabilizing a platform, improving authorization rates, or untangling hidden dependencies, I bring clarity to messy systems and turn insights into action.
 ---
 
-### 💼 What I Bring to the Table
-- 🚀 Marketplace & Platform Strategy  
-- 🔐 Payment Systems & Compliance (SOC 2, PCI DSS)  
-- 🔗 API Integrations & Cloud Migrations  
-- 🎨 UX Optimization & Data-Driven Experimentation  
-- 🤝 Cross-Functional Leadership & Agile Delivery  
+### 💼 What I Do Best
+- 💳 Payments Strategy & Architecture — authorization flows, risk, compliance, routing
+- 🧩 Systems Thinking & Root-Cause Problem Solving — mapping dependencies and resolving complex issues
+- 🔗 API Integrations & Cloud Migrations — modernizing systems for reliability and scale  
+- 📈 Observability & Metrics — building dashboards, identifying leading indicators, detecting anomalies
+- 🤝 Cross-Functional Alignment — translating engineering realities into clear business decisions
 
 *Curious how these pieces fit together? Let’s chat!*
 
