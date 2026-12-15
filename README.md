@@ -81,21 +81,21 @@ I design for the people integrating: safe retries, stable error codes, clear ver
 - Tooling that reduces manual work in product operations
 - Inclusive marketplace and payment flows
 
-<!--
-FEATURED PROJECTS: publish the harbor-pay-api-spec and ai-systems-portfolio repos first, then delete this comment wrapper.
+---
 
 ## Featured projects
 
-**[Harbor Pay API: Product Spec](https://github.com/kglatt/harbor-pay-api-spec)**
-A PRD and OpenAPI 3.1 contract for a payments API: idempotency, OAuth scopes, webhooks and a consistent error model, plus an AI-assisted decline explainer where deterministic rules make the decisions and the model only writes the explanation.
+**[AI Systems Projects](https://github.com/kglatt/ai-systems-projects)**
+Three product specs in different domains, each with an architecture, guardrails, an evaluation plan and a pilot path. The goals below are targets, not results.
+- **Security Questionnaire Responder (cybersecurity):** aims to turn a multi-day, 200-question customer security questionnaire into a same-day review. Drafts come from approved documents with citations, and a controls register blocks any answer that claims something the company doesn't do. The first release has the security lead approve every answer.
+- **Prior Authorization Packet Builder (healthcare administration):** aims to get a typical request assembled in under 15 minutes, so clinic staff spend their time on exceptions instead of searching the chart. Agents gather documents in parallel, a separate checker compares them with the health plan's published requirements, and staff and the clinician review before anything is submitted. It handles paperwork only, and clinical decisions stay with clinicians.
+- **Personal Data Removal Agent (consumer privacy):** aims to remove most of your data-broker listings within 45 days with no wrong-person submissions. It finds listings, files opt-outs and re-checks at 30, 60 and 90 days, while you approve each submission and handle the CAPTCHAs and email verification.
 
-**[AI Systems Portfolio](https://github.com/kglatt/ai-systems-portfolio)**
-Four design specs with architecture, guardrails and evaluation plans:
-- **Payments Ops Knowledge Assistant (RAG):** grounded answers with citations, and abstention when evidence is weak
-- **Chargeback and Dispute Evidence Builder (multi-agent):** a planner, parallel evidence agents and an independent judge that assemble a dispute package for a person to review and submit
-- **Personal Data Removal Agent (browser agent):** finds your own data-broker listings and files opt-outs, with your approval on every submission
-- **Checkout Smoke-Test Agent (browser agent):** sandbox checkout testing, verified independently through the API
--->
+**[API and Endpoints Projects](https://github.com/kglatt/api-and-endpoints-projects)**
+How do you ship an API change safely when ten systems and teams depend on it? Three product specs for a payments platform:
+- **External merchant API:** the endpoints merchants integrate with, built for safe retries and clear errors, including a decline explainer where fixed rules decide and AI only writes the wording
+- **Internal service and admin APIs:** risk, ledger, support search and dual-control refund approvals, so staff tools never touch the database directly
+- **Endpoints to stored procedures and connected systems:** how each endpoint reaches the database, events and other systems, plus a map of everything that changes when one field is added
 
 ---
 
