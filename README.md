@@ -77,7 +77,7 @@ Where I use it day to day:
 
 - **Operational reporting:** AI-assisted dashboards that replaced manual spreadsheet reporting
 - **System comprehension:** packing codebases into AI-readable context (Repomix) to trace dependencies and prepare sharper questions for engineering
-- **Discovery and analysis:** synthesizing research, pressure-testing requirements and drafting specs with ChatGPT
+- **Discovery and analysis:** synthesizing research, pressure-testing requirements and drafting specs with Claude and ChatGPT
 
 </details>
 
@@ -110,7 +110,7 @@ I design for the people integrating: safe retries, stable error codes, clear ver
 
 **Cloud and AI**
 
-![AWS](https://img.shields.io/badge/AWS-1e293b?style=flat-square) ![ChatGPT](https://img.shields.io/badge/ChatGPT-1e293b?style=flat-square) ![Repomix](https://img.shields.io/badge/Repomix-1e293b?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-1e293b?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-1e293b?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-1e293b?style=flat-square) ![Repomix](https://img.shields.io/badge/Repomix-1e293b?style=flat-square)
 
 ---
 
