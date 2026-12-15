@@ -1,6 +1,14 @@
-# Karla Glatt
+<p align="center">
+  <img src="assets/banner.svg" alt="Karla Glatt, Product Manager, Platform Systems and Payments" width="100%">
+</p>
 
-**Product Manager, Platform Systems and Payments · APIs · Applied AI**
+<p align="center">
+  <a href="https://www.linkedin.com/in/karlaglatt"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Karla_Glatt-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <img alt="Payments" src="https://img.shields.io/badge/Payments-0f766e?style=flat-square">
+  <img alt="APIs" src="https://img.shields.io/badge/APIs-0f766e?style=flat-square">
+  <img alt="Applied AI" src="https://img.shields.io/badge/Applied_AI-0f766e?style=flat-square">
+  <img alt="Systems thinking" src="https://img.shields.io/badge/Systems_thinking-0f766e?style=flat-square">
+</p>
 
 Product manager with 10+ years building and scaling payment systems, internal platforms and operationally complex products behind revenue-critical workflows. I own systems of record for cross-functional operations teams and turn regulatory, financial and process complexity into reliable software. My approach is systems-first: map the dependencies, instrument the system, isolate the root cause, and give engineering and the business a decision they can act on. I use AI and data to drive prioritization, with defined guardrails and fallbacks.
 
@@ -17,7 +25,32 @@ Product manager with 10+ years building and scaling payment systems, internal pl
 
 ---
 
-## Approach: system-level product management
+## Featured projects
+
+### [AI Systems Projects](https://github.com/kglatt/ai-systems-projects)
+
+Three product specs in different domains, each with an architecture, guardrails, an evaluation plan and a pilot path. The goals below are targets, not results.
+
+- **Security Questionnaire Responder (cybersecurity):** aims to turn a multi-day, 200-question customer security questionnaire into a same-day review. Drafts come from approved documents with citations, and a controls register blocks any answer that claims something the company doesn't do. The first release has the security lead approve every answer.
+- **Prior Authorization Packet Builder (healthcare administration):** aims to get a typical request assembled in under 15 minutes, so clinic staff spend their time on exceptions instead of searching the chart. Agents gather documents in parallel, a separate checker compares them with the health plan's published requirements, and staff and the clinician review before anything is submitted. It handles paperwork only, and clinical decisions stay with clinicians.
+- **Personal Data Removal Agent (consumer privacy):** aims to remove most of your data-broker listings within 45 days with no wrong-person submissions. It finds listings, files opt-outs and re-checks at 30, 60 and 90 days, while you approve each submission and handle the CAPTCHAs and email verification.
+
+### [API and Endpoints Projects](https://github.com/kglatt/api-and-endpoints-projects)
+
+How do you ship an API change safely when ten systems and teams depend on it? Three product specs for a payments platform:
+
+- **External merchant API:** the endpoints merchants integrate with, built for safe retries and clear errors, including a decline explainer where fixed rules decide and AI only writes the wording
+- **Internal service and admin APIs:** risk, ledger, support search and dual-control refund approvals, so staff tools never touch the database directly
+- **Endpoints to stored procedures and connected systems:** how each endpoint reaches the database, events and other systems, plus a map of everything that changes when one field is added
+
+---
+
+## How I work
+
+<details>
+<summary><b>Approach: system-level product management</b></summary>
+
+<br>
 
 Most payment failures are interaction failures between components: a gateway, a risk rule, a data feed, a team handoff. I work on the whole system rather than the symptom.
 
@@ -27,9 +60,12 @@ Most payment failures are interaction failures between components: a gateway, a 
 4. **Decide.** Present trade-offs in terms engineering and the business share.
 5. **Verify.** Measure the result against the baseline and keep the monitoring in place.
 
----
+</details>
 
-## Applied AI
+<details>
+<summary><b>Applied AI</b></summary>
+
+<br>
 
 Certified in AI for PM. My working principles:
 
@@ -43,24 +79,38 @@ Where I use it day to day:
 - **System comprehension:** packing codebases into AI-readable context (Repomix) to trace dependencies and prepare sharper questions for engineering
 - **Discovery and analysis:** synthesizing research, pressure-testing requirements and drafting specs with ChatGPT
 
----
+</details>
 
-## APIs
+<details>
+<summary><b>APIs</b></summary>
+
+<br>
 
 Through my work I've created and implemented APIs and endpoints that support the platform, including the Core API at JobTarget and payment gateway, tax and shipping integrations before that. I'm certified as an API Product Manager through API Academy.
 
 I design for the people integrating: safe retries, stable error codes, clear versioning, and good docs and a sandbox. I work with REST, Swagger/OpenAPI, OAuth and SAML.
 
+</details>
+
 ---
 
-## Technical toolbox
+## Toolbox
 
-| Area | Tools |
-| --- | --- |
-| APIs and identity | REST APIs, Swagger/OpenAPI, OAuth, SAML |
-| Data and observability | Datadog, SQL, MongoDB, Power BI, Google Analytics, Hotjar |
-| Product delivery | Jira, Confluence, Figma, HubSpot |
-| Cloud and AI | AWS, ChatGPT, Repomix |
+**APIs and identity**
+
+![REST APIs](https://img.shields.io/badge/REST_APIs-1e293b?style=flat-square) ![Swagger and OpenAPI](https://img.shields.io/badge/Swagger_%2F_OpenAPI-1e293b?style=flat-square&logo=swagger&logoColor=white) ![OAuth](https://img.shields.io/badge/OAuth-1e293b?style=flat-square) ![SAML](https://img.shields.io/badge/SAML-1e293b?style=flat-square)
+
+**Data and observability**
+
+![Datadog](https://img.shields.io/badge/Datadog-1e293b?style=flat-square&logo=datadog&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1e293b?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-1e293b?style=flat-square&logo=mongodb&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-1e293b?style=flat-square&logo=powerbi&logoColor=white) ![Google Analytics](https://img.shields.io/badge/Google_Analytics-1e293b?style=flat-square&logo=googleanalytics&logoColor=white) ![Hotjar](https://img.shields.io/badge/Hotjar-1e293b?style=flat-square&logo=hotjar&logoColor=white)
+
+**Product delivery**
+
+![Jira](https://img.shields.io/badge/Jira-1e293b?style=flat-square&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-1e293b?style=flat-square&logo=confluence&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-1e293b?style=flat-square&logo=figma&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-1e293b?style=flat-square&logo=hubspot&logoColor=white)
+
+**Cloud and AI**
+
+![AWS](https://img.shields.io/badge/AWS-1e293b?style=flat-square) ![ChatGPT](https://img.shields.io/badge/ChatGPT-1e293b?style=flat-square) ![Repomix](https://img.shields.io/badge/Repomix-1e293b?style=flat-square)
 
 ---
 
@@ -83,24 +133,8 @@ I design for the people integrating: safe retries, stable error codes, clear ver
 
 ---
 
-## Featured projects
-
-**[AI Systems Projects](https://github.com/kglatt/ai-systems-projects)**
-Three product specs in different domains, each with an architecture, guardrails, an evaluation plan and a pilot path. The goals below are targets, not results.
-- **Security Questionnaire Responder (cybersecurity):** aims to turn a multi-day, 200-question customer security questionnaire into a same-day review. Drafts come from approved documents with citations, and a controls register blocks any answer that claims something the company doesn't do. The first release has the security lead approve every answer.
-- **Prior Authorization Packet Builder (healthcare administration):** aims to get a typical request assembled in under 15 minutes, so clinic staff spend their time on exceptions instead of searching the chart. Agents gather documents in parallel, a separate checker compares them with the health plan's published requirements, and staff and the clinician review before anything is submitted. It handles paperwork only, and clinical decisions stay with clinicians.
-- **Personal Data Removal Agent (consumer privacy):** aims to remove most of your data-broker listings within 45 days with no wrong-person submissions. It finds listings, files opt-outs and re-checks at 30, 60 and 90 days, while you approve each submission and handle the CAPTCHAs and email verification.
-
-**[API and Endpoints Projects](https://github.com/kglatt/api-and-endpoints-projects)**
-How do you ship an API change safely when ten systems and teams depend on it? Three product specs for a payments platform:
-- **External merchant API:** the endpoints merchants integrate with, built for safe retries and clear errors, including a decline explainer where fixed rules decide and AI only writes the wording
-- **Internal service and admin APIs:** risk, ledger, support search and dual-control refund approvals, so staff tools never touch the database directly
-- **Endpoints to stored procedures and connected systems:** how each endpoint reaches the database, events and other systems, plus a map of everything that changes when one field is added
-
----
-
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/karlaglatt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Karla_Glatt-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karlaglatt)
 
 Open to conversations about payments platforms, API products and applied AI.
