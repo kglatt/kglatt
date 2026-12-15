@@ -1,44 +1,106 @@
-## 👋 Hi there, I'm Karla!
+# Karla Glatt
 
-🎯 **PRODUCT MANAGER | PAYMENTS • PLATFORM • COMMERCE**  
+**Product Manager, Platform Systems and Payments · APIs · Applied AI**
 
-I specialize in building and scaling payment systems. My strength is making complex environments understandable — and fixable — through observability, metrics, and systems thinking. Whether it's stabilizing a platform, improving authorization rates, or untangling hidden dependencies, I bring clarity to messy systems and turn insights into action.
----
-
-### 💼 What I Do Best
-- 💳 Payments Strategy & Architecture — authorization flows, risk, compliance, routing
-- 🧩 Systems Thinking & Root-Cause Problem Solving — mapping dependencies and resolving complex issues
-- 🔗 API Integrations & Cloud Migrations — modernizing systems for reliability and scale  
-- 📈 Observability & Metrics — building dashboards, identifying leading indicators, detecting anomalies
-- 🤝 Cross-Functional Alignment — translating engineering realities into clear business decisions
-
-*Curious how these pieces fit together? Let’s chat!*
+Product manager with 10+ years building and scaling payment systems, internal platforms and operationally complex products behind revenue-critical workflows. I own systems of record for cross-functional operations teams and turn regulatory, financial and process complexity into reliable software. My approach is systems-first: map the dependencies, instrument the system, isolate the root cause, and give engineering and the business a decision they can act on. I use AI and data to drive prioritization, with defined guardrails and fallbacks.
 
 ---
 
-### 🧠 My Tech Toolbox
+## Focus areas
 
-**Jira • Confluence • Datadog • HubSpot • MongoDB • Figma • SQL • REST APIs • AWS • OAuth/SAML • Swagger • Power BI • ChatGPT • Repomix • Hotjar • Google Analytics**
-
-*Ask me how I use these tools to solve problems!*
-
----
-
-### 📚 Education & Certifications
-- 🎓 MA in Accounting • Liberty University  
-- 🎓 BS in Computer & Information Science • Sacred Heart University  
-- 📜 Certified: API Product Manager, Product Discovery, AI for PM
+- I use AI to speed up analysis and reporting, and when I design AI features I set clear guardrails so people can trust what they get.
+- I own payments strategy, including authorization flows, routing, risk and compliance.
+- I treat APIs as products, so I care about the contract, authentication, versioning and how easy it is for other teams to integrate.
+- I look at how services, data and teams depend on each other, so problems get fixed at the root instead of coming back.
+- I build dashboards and early-warning metrics so we catch problems before customers do.
+- I help move systems onto platforms that are more reliable and easier to scale.
 
 ---
 
-### 🧩 What’s Inspiring Me Now
-- Exploring tools that simplify product ops  
-- Building inclusive marketplaces & payment flows  
-- Harnessing AI to accelerate product innovation  
+## Approach: system-level product management
+
+Most payment failures are interaction failures between components: a gateway, a risk rule, a data feed, a team handoff. I work on the whole system rather than the symptom.
+
+1. **Map.** Document services, data flows, ownership and dependencies before changing anything.
+2. **Instrument.** Define the metrics that expose degradation early, not after customers report it.
+3. **Diagnose.** Identify the root cause and confirm it with data.
+4. **Decide.** Present trade-offs in terms engineering and the business share.
+5. **Verify.** Measure the result against the baseline and keep the monitoring in place.
 
 ---
 
-### 📫 Let’s Connect!
+## Applied AI
 
-🔗 [LinkedIn](https://www.linkedin.com/in/karlaglatt)  
-💬 Feel free to reach out — I’m always open to new ideas and collaborations.
+Certified in AI for PM. My working principles:
+
+- **Use rules for decisions with financial, fraud or compliance risk.** Use models for language, summarization and analysis, where an error is low-impact and reviewable.
+- **Keep sensitive data out of model context,** and define a fallback path before launch.
+- **Evaluate before shipping.** Sample outputs, track accuracy and review failures on a regular schedule.
+
+Where I use it day to day:
+
+- **Operational reporting:** AI-assisted dashboards that replaced manual spreadsheet reporting
+- **System comprehension:** packing codebases into AI-readable context (Repomix) to trace dependencies and prepare sharper questions for engineering
+- **Discovery and analysis:** synthesizing research, pressure-testing requirements and drafting specs with ChatGPT
+
+---
+
+## APIs
+
+Through my work I've created and implemented APIs and endpoints that support the platform, including the Core API at JobTarget and payment gateway, tax and shipping integrations before that. I'm certified as an API Product Manager through API Academy.
+
+I design for the people integrating: safe retries, stable error codes, clear versioning, and good docs and a sandbox. I work with REST, Swagger/OpenAPI, OAuth and SAML.
+
+---
+
+## Technical toolbox
+
+| Area | Tools |
+| --- | --- |
+| APIs and identity | REST APIs, Swagger/OpenAPI, OAuth, SAML |
+| Data and observability | Datadog, SQL, MongoDB, Power BI, Google Analytics, Hotjar |
+| Product delivery | Jira, Confluence, Figma, HubSpot |
+| Cloud and AI | AWS, ChatGPT, Repomix |
+
+---
+
+## Education and certifications
+
+- MA in Accounting, Liberty University
+- MBA in Human Resources Management and Services, Columbia Central University
+- BS in Computer & Information Science, Sacred Heart University
+- API Product Manager, API Academy (2024)
+- Product Discovery Certification, Pendo (2025)
+- AI for PM
+
+---
+
+## Currently exploring
+
+- Where AI measurably speeds up product delivery, and where it does not
+- Tooling that reduces manual work in product operations
+- Inclusive marketplace and payment flows
+
+<!--
+FEATURED PROJECTS: publish the harbor-pay-api-spec and ai-systems-portfolio repos first, then delete this comment wrapper.
+
+## Featured projects
+
+**[Harbor Pay API: Product Spec](https://github.com/kglatt/harbor-pay-api-spec)**
+A PRD and OpenAPI 3.1 contract for a payments API: idempotency, OAuth scopes, webhooks and a consistent error model, plus an AI-assisted decline explainer where deterministic rules make the decisions and the model only writes the explanation.
+
+**[AI Systems Portfolio](https://github.com/kglatt/ai-systems-portfolio)**
+Four design specs with architecture, guardrails and evaluation plans:
+- **Payments Ops Knowledge Assistant (RAG):** grounded answers with citations, and abstention when evidence is weak
+- **Chargeback and Dispute Evidence Builder (multi-agent):** a planner, parallel evidence agents and an independent judge that assemble a dispute package for a person to review and submit
+- **Personal Data Removal Agent (browser agent):** finds your own data-broker listings and files opt-outs, with your approval on every submission
+- **Checkout Smoke-Test Agent (browser agent):** sandbox checkout testing, verified independently through the API
+-->
+
+---
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/karlaglatt)
+
+Open to conversations about payments platforms, API products and applied AI.
