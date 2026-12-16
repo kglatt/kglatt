@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 584" width="1000" height="584" role="img" aria-labelledby="t d">
+  <title id="t">How each AI project keeps a person in control</title>
+  <desc id="d">Three rows, one per project. In each, the model drafts or acts, a rule or check limits it, and a person makes the final decision. Security Questionnaire Responder (RAG): drafts answers citing approved documents, a controls register blocks unsupported claims, the security lead approves every answer. Prior Authorization Packet Builder (multi-agent): parallel agents gather chart documents, an independent judge checks plan requirements, staff and the clinician review before submitting. Personal Data Removal Agent (browser agent): the agent navigates sites, match scoring skips same-name strangers, and you approve each submission.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#0f3d3e"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1 L8 5 L1 9" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <rect width="1000" height="584" rx="14" fill="url(#bg)"/>
+
+    <rect x="48" y="36" width="16" height="16" rx="4" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+    <text x="74" y="44" dominant-baseline="central" font-size="15" fill="#cbd5e1">Model drafts or acts</text>
+    <rect x="300" y="36" width="16" height="16" rx="4" fill="#0d3b3a" stroke="#5eead4" stroke-width="1.5"/>
+    <text x="326" y="44" dominant-baseline="central" font-size="15" fill="#cbd5e1">Rule or check</text>
+    <rect x="500" y="36" width="16" height="16" rx="4" fill="#3a1f12" stroke="#fb923c" stroke-width="1.5"/>
+    <text x="526" y="44" dominant-baseline="central" font-size="15" fill="#cbd5e1">Person decides</text>
+
+    <text x="48" y="104" dominant-baseline="central" font-size="20" font-weight="700" fill="#ffffff">Security Questionnaire Responder</text>
+    <rect x="430" y="90" width="64" height="28" rx="14" fill="none" stroke="#475569" stroke-width="1.5"/>
+    <text x="462" y="104" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#cbd5e1">RAG</text>
+    <text x="952" y="104" text-anchor="end" dominant-baseline="central" font-size="15" fill="#94a3b8">Target: 200 questions, same day</text>
+    <rect x="48" y="128" width="272" height="72" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+    <text x="184" y="154" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="700" fill="#f1f5f9">Drafts answers</text>
+    <text x="184" y="180" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#94a3b8">Cites approved docs</text>
+    <line x1="326" y1="164" x2="358" y2="164" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <rect x="364" y="128" width="272" height="72" rx="10" fill="#0d3b3a" stroke="#5eead4" stroke-width="1.5"/>
+    <text x="500" y="154" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="700" fill="#f0fdfa">Controls register</text>
+    <text x="500" y="180" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#5eead4">Blocks unsupported claims</text>
+    <line x1="642" y1="164" x2="674" y2="164" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <rect x="680" y="128" width="272" height="72" rx="10" fill="#3a1f12" stroke="#fb923c" stroke-width="1.5"/>
+    <text x="816" y="154" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="700" fill="#fff7ed">Security lead</text>
+    <text x="816" y="180" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#fdba74">Approves every answer</text>
+
+    <text x="48" y="256" dominant-baseline="central" font-size="20" font-weight="700" fill="#ffffff">Prior Authorization Packet Builder</text>
+    <rect x="436" y="242" width="112" height="28" rx="14" fill="none" stroke="#475569" stroke-width="1.5"/>
+    <text x="492" y="256" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#cbd5e1">Multi-agent</text>
+    <text x="952" y="256" text-anchor="end" dominant-baseline="central" font-size="15" fill="#94a3b8">Target: under 15 minutes</text>
+    <rect x="48" y="280" width="272" height="72" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+    <text x="184" y="306" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="700" fill="#f1f5f9">Parallel agents</text>
+    <text x="184" y="332" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#94a3b8">Gather chart documents</text>
+    <line x1="326" y1="316" x2="358" y2="316" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <rect x="364" y="280" width="272" height="72" rx="10" fill="#0d3b3a" stroke="#5eead4" stroke-width="1.5"/>
+    <text x="500" y="306" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="700" fill="#f0fdfa">Independent judge</text>
+    <text x="500" y="332" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#5eead4">Checks plan requirements</text>
+    <line x1="642" y1="316" x2="674" y2="316" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <rect x="680" y="280" width="272" height="72" rx="10" fill="#3a1f12" stroke="#fb923c" stroke-width="1.5"/>
+    <text x="816" y="306" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="700" fill="#fff7ed">Staff and clinician</text>
+    <text x="816" y="332" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#fdba74">Review before submitting</text>
+
+    <text x="48" y="408" dominant-baseline="central" font-size="20" font-weight="700" fill="#ffffff">Personal Data Removal Agent</text>
+    <rect x="374" y="394" width="128" height="28" rx="14" fill="none" stroke="#475569" stroke-width="1.5"/>
+    <text x="438" y="408" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#cbd5e1">Browser agent</text>
+    <text x="952" y="408" text-anchor="end" dominant-baseline="central" font-size="15" fill="#94a3b8">Target: most removed in 45 days</text>
+    <rect x="48" y="432" width="272" height="72" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+    <text x="184" y="458" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="700" fill="#f1f5f9">Navigates sites</text>
+    <text x="184" y="484" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#94a3b8">Scans and fills forms</text>
+    <line x1="326" y1="468" x2="358" y2="468" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <rect x="364" y="432" width="272" height="72" rx="10" fill="#0d3b3a" stroke="#5eead4" stroke-width="1.5"/>
+    <text x="500" y="458" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="700" fill="#f0fdfa">Match scoring</text>
+    <text x="500" y="484" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#5eead4">Skips same-name strangers</text>
+    <line x1="642" y1="468" x2="674" y2="468" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <rect x="680" y="432" width="272" height="72" rx="10" fill="#3a1f12" stroke="#fb923c" stroke-width="1.5"/>
+    <text x="816" y="458" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="700" fill="#fff7ed">You</text>
+    <text x="816" y="484" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#fdba74">Approve each submission</text>
+
+    <text x="48" y="546" dominant-baseline="central" font-size="14" fill="#94a3b8">Design targets from the project specs, not measured results.</text>
+  </g>
+</svg>

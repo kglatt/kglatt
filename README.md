@@ -29,19 +29,23 @@ Product manager with 10+ years building and scaling payment systems, internal pl
 
 ### [AI Systems Projects](https://github.com/kglatt/ai-systems-projects)
 
-Three product specs in different domains, each with an architecture, guardrails, an evaluation plan and a pilot path. The goals below are targets, not results.
+Three product specs for AI in high-risk workflows. In each one the model drafts and a deterministic check or a person decides. Every spec covers the architecture, the control points, the evaluation plan and a pilot path. The numbers are design targets, not results.
 
-- **[Security Questionnaire Responder](https://github.com/kglatt/ai-systems-projects/tree/main/projects/01-rag-security-questionnaire-responder) (cybersecurity):** aims to turn a multi-day, 200-question customer security questionnaire into a same-day review. Drafts come from approved documents with citations, and a controls register blocks any answer that claims something the company doesn't do. The first release has the security lead approve every answer.
-- **[Prior Authorization Packet Builder](https://github.com/kglatt/ai-systems-projects/tree/main/projects/02-multi-agent-prior-authorization-builder) (healthcare administration):** aims to get a typical request assembled in under 15 minutes, so clinic staff spend their time on exceptions instead of searching the chart. Agents gather documents in parallel, a separate checker compares them with the health plan's published requirements, and staff and the clinician review before anything is submitted. It handles paperwork only, and clinical decisions stay with clinicians.
-- **[Personal Data Removal Agent](https://github.com/kglatt/ai-systems-projects/tree/main/projects/03-personal-data-removal-agent) (consumer privacy):** aims to remove most of your data-broker listings within 45 days with no wrong-person submissions. It finds listings, files opt-outs and re-checks at 30, 60 and 90 days, while you approve each submission and handle the CAPTCHAs and email verification.
+<p align="center">
+  <img src="assets/ai-projects-control-points.svg" alt="Three rows, one per AI project. In each, the model drafts or acts, a rule or check limits it, and a person makes the final decision." width="100%">
+</p>
+
+- **[Security Questionnaire Responder](https://github.com/kglatt/ai-systems-projects/tree/main/projects/01-rag-security-questionnaire-responder) (cybersecurity, RAG):** drafts answers from approved documents with citations, and a controls register blocks any claim the company can't support. The target is a 200-question questionnaire reviewed the same day instead of over several days. The security lead approves every answer in the first release, and a [runnable proof of concept](https://github.com/kglatt/ai-systems-projects/tree/main/projects/01-rag-security-questionnaire-responder/poc) tests the guardrails.
+- **[Prior Authorization Packet Builder](https://github.com/kglatt/ai-systems-projects/tree/main/projects/02-multi-agent-prior-authorization-builder) (healthcare administration, multi-agent):** parallel agents collect the chart documents, and a separate checker compares the packet with the health plan's published requirements. The target is a typical request assembled in under 15 minutes, so staff time goes to exceptions. Staff and the clinician review before anything is submitted. The system handles paperwork only, and clinical decisions stay with clinicians.
+- **[Personal Data Removal Agent](https://github.com/kglatt/ai-systems-projects/tree/main/projects/03-personal-data-removal-agent) (consumer privacy, browser agent):** finds data-broker listings, files opt-outs and re-checks at 30, 60 and 90 days. The target is most listings removed within 45 days with no wrong-person submissions. You approve every submission and handle the CAPTCHAs and email verification yourself.
 
 ### [API and Endpoints Projects](https://github.com/kglatt/api-and-endpoints-projects)
 
-How do you ship an API change safely when ten systems and teams depend on it? Three product specs for a payments platform:
+How do you change an API safely when ten systems and teams depend on it? Three product specs for a payments platform, from the merchant-facing contract down to the database.
 
-- **[External merchant API](https://github.com/kglatt/api-and-endpoints-projects/tree/main/projects/01-external-merchant-payments-api):** the endpoints merchants integrate with, built for safe retries and clear errors, including a decline explainer where fixed rules decide and AI only writes the wording
-- **[Internal service and admin APIs](https://github.com/kglatt/api-and-endpoints-projects/tree/main/projects/02-internal-service-and-admin-apis):** risk, ledger, support search and dual-control refund approvals, so staff tools never touch the database directly
-- **[Endpoints to stored procedures and connected systems](https://github.com/kglatt/api-and-endpoints-projects/tree/main/projects/03-endpoints-to-stored-procedures-and-systems):** how each endpoint reaches the database, events and other systems, plus a map of everything that changes when one field is added
+- **[External merchant API](https://github.com/kglatt/api-and-endpoints-projects/tree/main/projects/01-external-merchant-payments-api):** the contract merchants integrate against, designed for safe retries and actionable errors. It includes a decline explainer where fixed rules make the decision and AI only writes the explanation.
+- **[Internal service and admin APIs](https://github.com/kglatt/api-and-endpoints-projects/tree/main/projects/02-internal-service-and-admin-apis):** risk, ledger, support search and dual-control refund approvals, so staff tools go through governed APIs and never touch the database directly.
+- **[Endpoints to stored procedures and connected systems](https://github.com/kglatt/api-and-endpoints-projects/tree/main/projects/03-endpoints-to-stored-procedures-and-systems):** traces each endpoint to the database, events and downstream systems, with a change-impact map of everything affected when one field is added.
 
 ---
 
