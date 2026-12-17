@@ -124,12 +124,12 @@ I design for the people integrating: safe retries, stable error codes, clear ver
 
 ## Education and certifications
 
-- Product Discovery Certification, Pendo.io, 2025
-- API Product Manager, API Academy, 2024
-- AI for Product Management, Pendo.io, 2023
 - Liberty University, Master's Degree, Accounting | 2017 – 2019
 - Columbia Central University, MBA, Human Resources | 2010 – 2012
 - Universidad del Sagrado Corazón, Bachelor's Degree, Computer Science | 2007 – 2010
+- Product Discovery Certification, Pendo.io, 2025
+- API Product Manager, API Academy, 2024
+- AI for Product Management, Pendo.io, 2023
 
 ---
 
