@@ -47,10 +47,6 @@ Product specifications exploring the design of a governed payments API ecosystem
 
 [Explore API & Endpoints Projects](https://github.com/kglatt/api-and-endpoints-projects)
 
-### Platform Product Case Studies
-
-Professional product case studies documenting platform modernization, payment optimization, operational reliability, and measurable business outcomes.
-
 ---
 
 ## How I work
