@@ -139,8 +139,8 @@ I design for the people integrating: safe retries, stable error codes, clear ver
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Karla_Glatt-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karlaglatt)
-[![MentorCruise](https://img.shields.io/badge/MentorCruise-Karla_Glatt-0f766e?style=flat-square)](https://mentorcruise.com/mentor/karlaglatt/)
-[![Medium](https://img.shields.io/badge/Medium-Karla_Glatt-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@karlaglatt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karlaglatt)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@karlaglatt)
+[![MentorCruise](https://img.shields.io/badge/MentorCruise-0f766e?style=flat-square)](https://mentorcruise.com/mentor/karlaglatt/)
 
 Open to conversations about payments platforms, API products and applied AI.
